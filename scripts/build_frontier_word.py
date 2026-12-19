@@ -15,8 +15,7 @@ EXPECTED = {"math": 5, "images": 2, "tables": 3}
 TITLE = "前沿共生计划扩展工作包：首轮五条主线"
 REPORT_MODE = "expansion"
 WORKSPACE = ROOT.parent
-SHARED = WORKSPACE / ".worktrees/provider-main-integration/research/physical-intuition"
-sys.path.insert(0, str(SHARED))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_total_word import audit_docx_package, normalize_math_commands, paragraph_ancestor, scale_extent  # noqa: E402
 
 
