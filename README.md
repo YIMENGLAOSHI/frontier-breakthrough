@@ -3,8 +3,8 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-11-28 · 153 次提交 · **千界花园 · 研究线**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 以公开证据为入口、以可复现验证为基础、以真实回馈为目标的跨学科研究计划。我们不复制大科学装置，不把“收藏项目”当成“追赶”，也不以跨学科叙事代替实验。
 
@@ -161,7 +161,7 @@
 - 任何新规律必须接受留出数据、跨条件、量纲、基线和负结果检验。
 - 化学数据异常先排查单位、算法、结构与实验条件，不能把差异直接称为造假。
 - 不把外部设施或论文写成我们的合作方、成果或能力。
-- 证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+- 证据记录格式见 [yimeng2026/evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)。
 
 ## 当前范围
 
